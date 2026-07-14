@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CSS Fundamentals Explorer - Learn CSS through beautiful visual examples. A complete guide for beginners." />
+  <title>CSS Fundamentals Explorer</title>
+
+  <!-- External stylesheet (the ONLY CSS file used in this project) -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER  +  NAVIGATION
+       Sticky top header containing the logo and primary nav.
+       ============================================================ -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="#top" class="logo" aria-label="CSS Fundamentals Explorer home">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span class="logo-text">CSS Fundamentals Explorer</span>
+      </a>
+
+      <!-- Primary navigation -->
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#what-is-css">Intro</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#topics">Topics</a></li>
+          <li><a href="#footer">Footer</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Anchor target so the logo "home" link has somewhere to go -->
+  <span id="top" class="anchor-target"></span>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <p class="hero-badge">Learn by seeing</p>
+      <h1 id="hero-title">Master the Fundamentals of <span>CSS</span></h1>
+      <p class="hero-lead">
+        A hands-on, visual guide to the building blocks of modern web styling.
+        Every concept comes with a live example you can see right in your browser.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">Start Exploring</a>
+        <a class="btn btn-ghost" href="#what-is-css">What is CSS?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MAIN  (intro sections + topics grid + sidebar)
+       ============================================================ -->
+  <main class="layout">
+
+    <!-- ============================== STICKY SIDEBAR ============================== -->
+    <aside class="sidebar" aria-label="Topics navigation">
+      <nav aria-label="Topic links">
+        <h2 class="sidebar-title">Contents</h2>
+        <ul class="sidebar-list">
+          <li><a href="#what-is-css">What is CSS?</a></li>
+          <li><a href="#why-css">Why Learn CSS?</a></li>
+          <li><a href="#features">Project Features</a></li>
+          <li><a href="#topics">All Topics</a></li>
+          <li class="sidebar-divider"></li>
+          <li><a href="#syntax">1. CSS Syntax</a></li>
+          <li><a href="#comments">2. CSS Comments</a></li>
+          <li><a href="#selectors">3. Selectors</a></li>
+          <li><a href="#specificity">4. Specificity</a></li>
+          <li><a href="#cascade">5. Cascade</a></li>
+          <li><a href="#inheritance">6. Inheritance</a></li>
+          <li><a href="#colors">7. Colors</a></li>
+          <li><a href="#units">8. Units</a></li>
+          <li><a href="#background">9. Background</a></li>
+          <li><a href="#borders">10. Borders</a></li>
+          <li><a href="#width">11. Width</a></li>
+          <li><a href="#height">12. Height</a></li>
+          <li><a href="#margin">13. Margin</a></li>
+          <li><a href="#padding">14. Padding</a></li>
+          <li><a href="#box-model">15. Box Model</a></li>
+          <li><a href="#box-sizing">16. Box Sizing</a></li>
+          <li><a href="#overflow">17. Overflow</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- ============================== CONTENT COLUMN ============================== -->
+    <div class="content">
+
+      <!-- ----------- WHAT IS CSS ----------- -->
+      <section id="what-is-css" class="card intro-card" aria-labelledby="what-is-css-title">
+        <h2 id="what-is-css-title" class="section-title">What is CSS?</h2>
+        <p>
+          <strong>CSS</strong> (Cascading Style Sheets) is the language we use to
+          describe how HTML elements should <em>look</em>. Where HTML provides the
+          <em>structure</em> of a page, CSS controls its <em>presentation</em> &mdash;
+          colors, layout, spacing, typography, and responsive behaviour.
+        </p>
+        <p>
+          With CSS you can turn plain black-and-white text into a polished, modern
+          interface that adapts beautifully to phones, tablets, and desktops.
+        </p>
+      </section>
+
+      <!-- ----------- WHY LEARN CSS ----------- -->
+      <section id="why-css" class="card intro-card" aria-labelledby="why-css-title">
+        <h2 id="why-css-title" class="section-title">Why Learn CSS?</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">🎨</div>
+            <h3>Style &amp; Design</h3>
+            <p>Control color, typography, shadows, and spacing to make beautiful interfaces.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">📱</div>
+            <h3>Responsive Layouts</h3>
+            <p>Build pages that adapt fluidly to phones, tablets, and large monitors.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">⚙️</div>
+            <h3>Layout Power</h3>
+            <p>Flexbox and Grid let you craft complex layouts with clean, minimal code.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3>Performance</h3>
+            <p>Native CSS is fast, cacheable, and requires no external libraries.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ----------- PROJECT FEATURES ----------- -->
+      <section id="features" class="card intro-card" aria-labelledby="features-title">
+        <h2 id="features-title" class="section-title">Project Features</h2>
+        <p>This page itself is a live example of good HTML &amp; CSS. It demonstrates:</p>
+        <ul class="check-list">
+          <li>Semantic HTML5 elements (<code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>footer</code>)</li>
+          <li>CSS Custom Properties (variables) for a consistent design system</li>
+          <li>Flexbox and CSS Grid for layout</li>
+          <li>A sticky sidebar for quick navigation</li>
+          <li>Smooth hover effects and transitions</li>
+          <li>Fully responsive design with no horizontal scrolling</li>
+        </ul>
+      </section>
+
+      <!-- ===========================================================
+           TOPICS SECTION
+           Each topic is its own <article class="card"> inside this section.
+           =========================================================== -->
+      <section id="topics" aria-labelledby="topics-title" class="topics-section">
+        <h2 id="topics-title" class="page-title">Explore the Topics</h2>
+        <p class="page-subtitle">Every topic below includes a definition, syntax, a live visual example, code, and notes.</p>
+
+        <!-- ====================== 1. CSS SYNTAX ====================== -->
+        <article id="syntax" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">01</span>
+            <h3 class="topic-title">CSS Syntax</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            A CSS rule is made of a <strong>selector</strong> and a <strong>declaration block</strong>.
+            The selector points to the element(s) to style; the block contains one or more
+            <em>property: value;</em> declarations.
+          </p>
+
+          <p class="topic-part"><span class="label">Syntax</span></p>
+          <pre class="code">selector {
+  property: value;
+}</pre>
+
+          <p class="topic-part"><span class="label">Explanation</span>
+            The browser reads each declaration and applies it to every element matched by the selector.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <p class="demo-box">I am a styled paragraph.</p>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">p {
+  color: #ffffff;
+  background-color: #6366f1;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}</pre>
+
+          <p class="topic-part"><span class="label">Output</span>
+            The paragraph above is white text on an indigo background with rounded corners and padding.
+          </p>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Always end a declaration with a semicolon. The last one is optional, but including it is best practice.
+          </p>
+        </article>
+
+        <!-- ====================== 2. CSS COMMENTS ====================== -->
+        <article id="comments" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">02</span>
+            <h3 class="topic-title">CSS Comments</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Comments are notes inside your CSS that the browser ignores. They help document your code.
+          </p>
+
+          <p class="topic-part"><span class="label">Syntax</span></p>
+          <pre class="code">/* This is a single-line comment */
+
+/*
+  This is a
+  multi-line comment
+ */</pre>
+
+          <p class="topic-part"><span class="label">Explanation</span>
+            Comments begin with <code>/*</code> and end with <code>*/</code>. They can sit on their own line or wrap any amount of text.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <p class="demo-box demo-comment">Comments are invisible in the browser, but they make your code easier to maintain.</p>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">/* Primary button style */
+.btn {
+  color: white;
+  background-color: var(--color-primary);
+  /* border-radius rounds the corners */
+  border-radius: 0.5rem;
+}</pre>
+
+          <p class="topic-part"><span class="label">Output</span>
+            A styled box. The comments do not appear on screen &mdash; only the resulting style does.
+          </p>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Use comments to explain <em>why</em>, not <em>what</em>. Over-commenting obvious code can add noise.
+          </p>
+        </article>
+
+        <!-- ====================== 3. SELECTORS ====================== -->
+        <article id="selectors" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">03</span>
+            <h3 class="topic-title">CSS Selectors</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Selectors target the HTML element(s) you want to style. CSS offers many selector types for different needs.
+          </p>
+
+          <!-- Universal -->
+          <h4 class="sub-title">Universal Selector &nbsp;<code>*</code></h4>
+          <p>Selects <strong>every</strong> element on the page.</p>
+          <div class="demo">
+            <div class="demo-row demo-universal">
+              <span>span</span> <p>paragraph</p> <em>emphasis</em>
+            </div>
+          </div>
+          <pre class="code">* { box-sizing: border-box; }</pre>
+
+          <!-- Element -->
+          <h4 class="sub-title">Element Selector &nbsp;<code>element</code></h4>
+          <p>Selects all elements of a given type.</p>
+          <div class="demo">
+            <p class="demo-element">I am a &lt;p&gt; element styled directly.</p>
+          </div>
+          <pre class="code">p { font-style: italic; color: var(--color-primary); }</pre>
+
+          <!-- Class -->
+          <h4 class="sub-title">Class Selector &nbsp;<code>.class</code></h4>
+          <p>Selects elements that share the same class attribute. Reusable across many elements.</p>
+          <div class="demo">
+            <span class="demo-class">I have class="demo-class"</span>
+            <span class="demo-class">Me too!</span>
+          </div>
+          <pre class="code">.demo-class { background: #ecfdf5; padding: 0.4rem 0.8rem; border-radius: 6px; }</pre>
+
+          <!-- ID -->
+          <h4 class="sub-title">ID Selector &nbsp;<code>#id</code></h4>
+          <p>Selects a single unique element by its id.</p>
+          <div class="demo">
+            <p id="demo-id">I am the only element with this id.</p>
+          </div>
+          <pre class="code">#demo-id { border: 2px dashed var(--color-primary); padding: 0.5rem; }</pre>
+
+          <!-- Group -->
+          <h4 class="sub-title">Group Selector &nbsp;<code>a, b</code></h4>
+          <p>Applies the same styles to several selectors at once.</p>
+          <div class="demo">
+            <h5 class="demo-group">Heading</h5>
+            <p class="demo-group">Paragraph</p>
+            <span class="demo-group">Span</span>
+          </div>
+          <pre class="code">h5, p, span.demo-group { color: #db2777; font-weight: 700; }</pre>
+
+          <!-- Descendant -->
+          <h4 class="sub-title">Descendant Selector &nbsp;<code>a b</code></h4>
+          <p>Selects elements that live anywhere inside another element.</p>
+          <div class="demo">
+            <div class="demo-ancestor">
+              <p>Descendant paragraph &mdash; styled because it lives inside .demo-ancestor.</p>
+            </div>
+          </div>
+          <pre class="code">.demo-ancestor p { background: #fef3c7; padding: 0.5rem; }</pre>
+
+          <!-- Child -->
+          <h4 class="sub-title">Child Selector &nbsp;<code>a &gt; b</code></h4>
+          <p>Selects only <strong>direct</strong> children of an element.</p>
+          <div class="demo">
+            <div class="demo-parent">
+              <p>Direct child &mdash; styled.</p>
+              <div>
+                <p>Grandchild &mdash; NOT styled (not a direct child).</p>
+              </div>
+            </div>
+          </div>
+          <pre class="code">.demo-parent > p { border-left: 4px solid var(--color-primary); padding-left: 0.5rem; }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Prefer classes over IDs for styling &mdash; classes are reusable and lower in specificity.
+          </p>
+        </article>
+
+        <!-- ====================== 4. SPECIFICITY ====================== -->
+        <article id="specificity" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">04</span>
+            <h3 class="topic-title">Specificity</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Specificity is the algorithm the browser uses to decide which rule wins when multiple rules target the same element.
+          </p>
+
+          <p class="topic-part"><span class="label">Hierarchy (low → high)</span></p>
+          <ol class="ordered-list">
+            <li>Element / pseudo-element &nbsp;<code>(0,0,1)</code></li>
+            <li>Class / pseudo-class / attribute &nbsp;<code>(0,1,0)</code></li>
+            <li>ID &nbsp;<code>(1,0,0)</code></li>
+            <li>Inline style &nbsp;<code>(1,0,0,0)</code></li>
+            <li><code>!important</code> &mdash; overrides almost everything</li>
+          </ol>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <p class="specificity-box" id="specificity-box">The ID rule wins over the class rule.</p>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">/* class — specificity (0,1,0) */
+.specificity-box { color: #ef4444; }
+
+/* id — specificity (1,0,0) WINS */
+#specificity-box { color: #10b981; }</pre>
+
+          <p class="topic-part"><span class="label">Output</span>
+            The text is green because the ID selector has higher specificity than the class selector.
+          </p>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Rely on specificity order, not <code>!important</code>, whenever possible.
+          </p>
+        </article>
+
+        <!-- ====================== 5. CASCADE ====================== -->
+        <article id="cascade" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">05</span>
+            <h3 class="topic-title">The Cascade</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            The <strong>cascade</strong> is the process of combining multiple style sheets and resolving conflicts between rules.
+          </p>
+
+          <p class="topic-part"><span class="label">Conflict resolution order</span></p>
+          <ol class="ordered-list">
+            <li>Importance (<code>!important</code> wins)</li>
+            <li>Specificity (higher wins)</li>
+            <li>Source order (later rule wins when the above tie)</li>
+          </ol>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <p class="cascade-box">The later rule wins because specificity is equal.</p>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.cascade-box { background-color: #fde68a; } /* first */
+.cascade-box { background-color: #bbf7d0; } /* later — WINS */</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Putting rules in a sensible, consistent order makes the cascade predictable.
+          </p>
+        </article>
+
+        <!-- ====================== 6. INHERITANCE ====================== -->
+        <article id="inheritance" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">06</span>
+            <h3 class="topic-title">Inheritance</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Some CSS properties (like <code>color</code> and <code>font-family</code>) are passed down from a parent to its children automatically.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <div class="inherit-parent">
+              <p>Child paragraph inherits the parent's color &amp; font.</p>
+              <p>So does this one.</p>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.inherit-parent {
+  color: #2563eb;
+  font-family: Georgia, serif;
+}
+/* &lt;p&gt; children inherit color + font automatically */</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Box-model properties (<code>margin</code>, <code>padding</code>, <code>border</code>) are NOT inherited.
+          </p>
+        </article>
+
+        <!-- ====================== 7. COLORS ====================== -->
+        <article id="colors" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">07</span>
+            <h3 class="topic-title">Colors</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            CSS lets you describe colors several ways: named colors, HEX, RGB/RGBA, and HSL.
+          </p>
+
+          <h4 class="sub-title">Named Colors</h4>
+          <p>Human-friendly keywords like <code>tomato</code>, <code>cyan</code>, <code>gold</code>.</p>
+
+          <h4 class="sub-title">HEX</h4>
+          <p>A <code>#</code> followed by six hex digits: <code>#6366f1</code>.</p>
+
+          <h4 class="sub-title">RGB</h4>
+          <p>Red, Green, Blue channels from 0&ndash;255: <code>rgb(99,102,241)</code>.</p>
+
+          <h4 class="sub-title">RGBA</h4>
+          <p>Like RGB with an alpha (transparency) channel: <code>rgba(99,102,241,0.5)</code>.</p>
+
+          <h4 class="sub-title">HSL</h4>
+          <p>Hue (0&ndash;360), Saturation %, Lightness %: <code>hsl(239,84%,67%)</code>.</p>
+
+          <p class="topic-part"><span class="label">Visual Example &mdash; Color Palette</span></p>
+          <div class="demo">
+            <div class="palette">
+              <div class="swatch swatch-named">tomato</div>
+              <div class="swatch swatch-hex">#6366f1</div>
+              <div class="swatch swatch-rgb">rgb(16,185,129)</div>
+              <div class="swatch swatch-rgba">rgba(217,119,6,.85)</div>
+              <div class="swatch swatch-hsl">hsl(239,84%,67%)</div>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.named  { color: tomato; }
+.hex    { color: #6366f1; }
+.rgb    { color: rgb(16,185,129); }
+.rgba   { color: rgba(217,119,6,0.85); }
+.hsl    { color: hsl(239,84%,67%); }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            HSL makes it easy to build harmonious palettes &mdash; tweak the hue while keeping saturation/lightness constant.
+          </p>
+        </article>
+
+        <!-- ====================== 8. UNITS ====================== -->
+        <article id="units" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">08</span>
+            <h3 class="topic-title">Units</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Units define sizes for things like font-size, padding, and width.
+          </p>
+
+          <ul class="check-list">
+            <li><strong>px</strong> &mdash; fixed pixels, not relative to anything.</li>
+            <li><strong>%</strong> &mdash; relative to the parent element's size.</li>
+            <li><strong>em</strong> &mdash; relative to the parent's font-size.</li>
+            <li><strong>rem</strong> &mdash; relative to the root (<code>&lt;html&gt;</code>) font-size.</li>
+            <li><strong>vw / vh</strong> &mdash; 1% of the viewport's width / height.</li>
+            <li><strong>vmin / vmax</strong> &mdash; 1% of the smaller / larger viewport dimension.</li>
+          </ul>
+
+          <p class="topic-part"><span class="label">Visual Example &mdash; px vs rem vs em vs %</span></p>
+          <div class="demo">
+            <div class="units-wrap">
+              <p class="u-px">16px text</p>
+              <p class="u-rem">1.25rem text</p>
+              <div class="u-em-parent">
+                <p class="u-em">1.2em text (relative to parent)</p>
+              </div>
+              <div class="u-percent">50% wide of parent</div>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.u-px        { font-size: 16px; }
+.u-rem       { font-size: 1.25rem; }
+.u-em-parent { font-size: 20px; }
+.u-em        { font-size: 1.2em; }   /* = 24px */
+.u-percent   { width: 50%; }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Prefer <code>rem</code> for font-sizes &mdash; it scales consistently and respects user preferences.
+          </p>
+        </article>
+
+        <!-- ====================== 9. BACKGROUND ====================== -->
+        <article id="background" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">09</span>
+            <h3 class="topic-title">Background</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            The <code>background-*</code> properties control the background color, image, repetition, position, and size of an element.
+          </p>
+
+          <ul class="check-list">
+            <li><code>background-color</code> &mdash; solid fill behind the element.</li>
+            <li><code>background-image</code> &mdash; an image or gradient.</li>
+            <li><code>background-repeat</code> &mdash; tile (repeat) or show once.</li>
+            <li><code>background-position</code> &mdash; where the image sits.</li>
+            <li><code>background-size</code> &mdash; how big the image is (e.g. <code>cover</code>).</li>
+          </ul>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <div class="bg-demo-grid">
+              <div class="bg-color">color</div>
+              <div class="bg-gradient">gradient image</div>
+              <div class="bg-no-repeat">no-repeat</div>
+              <div class="bg-cover">size: cover</div>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.bg-color     { background-color: #6366f1; }
+.bg-gradient  { background-image: linear-gradient(135deg,#6366f1,#ec4899); }
+.bg-no-repeat {
+  background-image: radial-gradient(#fff 20%, transparent 21%);
+  background-size: 20px 20px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.bg-cover     {
+  background-image: linear-gradient(#10b981,#3b82f6);
+  background-size: cover;
+}</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            <code>background-size: cover</code> fills the box without distorting; <code>contain</code> fits the whole image inside.
+          </p>
+        </article>
+
+        <!-- ====================== 10. BORDERS ====================== -->
+        <article id="borders" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">10</span>
+            <h3 class="topic-title">Borders</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Borders draw a line around an element. You control the style, width, color, and corner roundness.
+          </p>
+
+          <ul class="check-list">
+            <li><code>border</code> &mdash; shorthand for style, width, color.</li>
+            <li><code>border-style</code> &mdash; solid, dashed, dotted, double&hellip;</li>
+            <li><code>border-width</code> &mdash; thickness.</li>
+            <li><code>border-color</code> &mdash; color of the line.</li>
+            <li><code>border-radius</code> &mdash; rounds the corners.</li>
+          </ul>
+
+          <p class="topic-part"><span class="label">Visual Example &mdash; Border Styles &amp; Radius</span></p>
+          <div class="demo">
+            <div class="border-row">
+              <div class="b-solid">solid</div>
+              <div class="b-dashed">dashed</div>
+              <div class="b-dotted">dotted</div>
+            </div>
+            <div class="radius-row">
+              <div class="r-square">Square</div>
+              <div class="r-rounded">Rounded</div>
+              <div class="r-circle">Circle</div>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.b-solid  { border: 3px solid #6366f1; }
+.b-dashed { border: 3px dashed #ec4899; }
+.b-dotted { border: 3px dotted #10b981; }
+
+.r-square { border-radius: 0; }
+.r-rounded{ border-radius: 12px; }
+.r-circle { border-radius: 50%; }   /* needs equal width &amp; height */</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            <code>border-radius: 50%</code> only makes a perfect circle when width equals height.
+          </p>
+        </article>
+
+        <!-- ====================== 11. WIDTH ====================== -->
+        <article id="width" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">11</span>
+            <h3 class="topic-title">Width</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            The <code>width</code> property sets the horizontal size of an element's content box.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <div class="width-25">width: 25%</div>
+            <div class="width-50">width: 50%</div>
+            <div class="width-75">width: 75%</div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.width-25 { width: 25%; }
+.width-50 { width: 50%; }
+.width-75 { width: 75%; }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            <code>max-width</code> is often more useful than <code>width</code> for readable text columns.
+          </p>
+        </article>
+
+        <!-- ====================== 12. HEIGHT ====================== -->
+        <article id="height" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">12</span>
+            <h3 class="topic-title">Height</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            The <code>height</code> property sets the vertical size of an element's content box.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo height-demo">
+            <div class="height-small">80px</div>
+            <div class="height-medium">140px</div>
+            <div class="height-large">200px</div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.height-small  { height: 80px; }
+.height-medium { height: 140px; }
+.height-large  { height: 200px; }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Avoid fixed heights for text containers &mdash; content may overflow on small screens.
+          </p>
+        </article>
+
+        <!-- ====================== 13. MARGIN ====================== -->
+        <article id="margin" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">13</span>
+            <h3 class="topic-title">Margin</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Margins create space <strong>outside</strong> an element, pushing other elements away.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example &mdash; Two boxes, different margins</span></p>
+          <div class="demo margin-demo">
+            <div class="margin-track">
+              <div class="margin-box small-margin">small margin</div>
+            </div>
+            <div class="margin-track">
+              <div class="margin-box big-margin">big margin</div>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.small-margin { margin: 8px; }
+.big-margin   { margin: 32px; }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Vertical margins between adjacent block elements <em>collapse</em> &mdash; only the larger one survives.
+          </p>
+        </article>
+
+        <!-- ====================== 14. PADDING ====================== -->
+        <article id="padding" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">14</span>
+            <h3 class="topic-title">Padding</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Padding creates space <strong>inside</strong> an element, between its content and its border.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example &mdash; Identical boxes, different padding</span></p>
+          <div class="demo padding-demo">
+            <div class="padding-box small-pad">small padding</div>
+            <div class="padding-box big-pad">big padding</div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.small-pad { padding: 6px; }
+.big-pad   { padding: 28px; }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Padding adds to an element's size unless <code>box-sizing: border-box</code> is set (see Box Sizing).
+          </p>
+        </article>
+
+        <!-- ====================== 15. BOX MODEL ====================== -->
+        <article id="box-model" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">15</span>
+            <h3 class="topic-title">The Box Model</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            Every element is a rectangular box made of four layers: <strong>content</strong>, <strong>padding</strong>, <strong>border</strong>, and <strong>margin</strong>.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo">
+            <div class="box-model-demo">
+              <div class="bm-margin">margin
+                <div class="bm-border">border
+                  <div class="bm-padding">padding
+                    <div class="bm-content">content</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.box {
+  width: 200px;
+  padding: 20px;
+  border: 5px solid #6366f1;
+  margin: 15px;
+}
+/* total width = 200 + 40 + 10 = 250px (content-box) */</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Understanding the box model is essential to controlling layout and spacing.
+          </p>
+        </article>
+
+        <!-- ====================== 16. BOX SIZING ====================== -->
+        <article id="box-sizing" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">16</span>
+            <h3 class="topic-title">Box Sizing</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            <code>box-sizing</code> controls whether padding and border are <em>included</em> in an element's declared width/height.
+          </p>
+
+          <ul class="check-list">
+            <li><code>content-box</code> (default) &mdash; width = content only. Padding &amp; border are added on top.</li>
+            <li><code>border-box</code> &mdash; width = content + padding + border. Much easier to size!</li>
+          </ul>
+
+          <p class="topic-part"><span class="label">Visual Example</span></p>
+          <div class="demo box-sizing-demo">
+            <div class="bs-content">content-box<br>(grows beyond 100px)</div>
+            <div class="bs-border">border-box<br>(stays 100px)</div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">/* The modern reset everyone uses */
+* {
+  box-sizing: border-box;
+}
+
+.bs-content { box-sizing: content-box; }
+.bs-border  { box-sizing: border-box;  }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            Setting <code>box-sizing: border-box</code> on every element is one of the most useful CSS resets.
+          </p>
+        </article>
+
+        <!-- ====================== 17. OVERFLOW ====================== -->
+        <article id="overflow" class="card topic-card">
+          <header class="topic-head">
+            <span class="topic-number">17</span>
+            <h3 class="topic-title">Overflow</h3>
+          </header>
+
+          <p class="topic-part"><span class="label">Definition</span>
+            <code>overflow</code> decides what happens when content is too big for its container.
+          </p>
+
+          <p class="topic-part"><span class="label">Visual Example &mdash; visible / hidden / scroll / auto</span></p>
+          <div class="demo overflow-grid">
+            <div class="of-box of-visible">
+              <span class="of-label">visible</span>
+              <p>Overflowing text spills outside the box because overflow is visible.</p>
+            </div>
+            <div class="of-box of-hidden">
+              <span class="of-label">hidden</span>
+              <p>Overflowing text is clipped and you cannot see the rest of it at all.</p>
+            </div>
+            <div class="of-box of-scroll">
+              <span class="of-label">scroll</span>
+              <p>Scrollbars always appear so you can scroll to read everything inside this box.</p>
+            </div>
+            <div class="of-box of-auto">
+              <span class="of-label">auto</span>
+              <p>Scrollbars appear only when needed — the browser decides for you.</p>
+            </div>
+          </div>
+
+          <p class="topic-part"><span class="label">Code Example</span></p>
+          <pre class="code">.of-visible { overflow: visible; }
+.of-hidden  { overflow: hidden;  }
+.of-scroll  { overflow: scroll;  }
+.of-auto    { overflow: auto;    }</pre>
+
+          <p class="topic-part"><span class="label">Notes</span>
+            <code>overflow-x</code> and <code>overflow-y</code> let you control each axis independently.
+          </p>
+        </article>
+
+      </section>
+      <!-- /topics-section -->
+    </div>
+    <!-- /content -->
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span>CSS Fundamentals Explorer</span>
+      </div>
+      <p class="footer-tag">Created for CSS Learning</p>
+      <p class="footer-copy">&copy; <span>2026</span> CSS Fundamentals Explorer. All rights reserved.</p>
+      <p class="footer-meta">Built with semantic HTML5 &amp; pure CSS3 — no frameworks, no JavaScript.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
